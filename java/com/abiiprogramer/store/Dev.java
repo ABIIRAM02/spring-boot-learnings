@@ -8,7 +8,8 @@ public class Dev {
 
     private Laptop lap;
 
-    public Dev(Laptop laptop){
+    @Autowired
+    public void setLaptop(Laptop laptop){
         this.lap = laptop;
     }
 

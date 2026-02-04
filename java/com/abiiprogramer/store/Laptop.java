@@ -6,6 +6,6 @@ import org.springframework.stereotype.Component;
 public class Laptop {
 
     public void playToLearn(){
-        System.out.println("Learning constructor injection");
+        System.out.println("Learning setter injection");
     }
 }
