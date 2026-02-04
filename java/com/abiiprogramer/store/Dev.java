@@ -1,20 +1,20 @@
 package com.abiiprogramer.store;
 
-import org.springframework.boot.SpringApplication;
-import org.springframework.boot.autoconfigure.SpringBootApplication;
-import org.springframework.context.ApplicationContext;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
 
-@SpringBootApplication
+@Component
 public class Dev {
 
-	public static void main(String[] args) {
+    private Laptop lap;
 
-//        Application context is the type of IOC container - which spring creates instances in that
-        ApplicationContext context = SpringApplication.run(Dev.class, args);
+    public Dev(Laptop laptop){
+        this.lap = laptop;
+    }
 
-        Laptop laptop = context.getBean(Laptop.class);
-        laptop.playToLearn();
-
-	}
+    public void build(){
+        lap.playToLearn();
+        System.out.println("Building Application");
+    };
 
 }
